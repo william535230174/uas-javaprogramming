@@ -1,0 +1,20 @@
+{
+    "java.project.sourcePaths": [
+        "src",
+        "."
+    ],
+    "java.project.referencedLibraries": [
+        "d:\\Coding Apps\\JavaFX\\javafx-sdk-25\\lib\\javafx.web.jar",
+        "d:\\Coding Apps\\JavaFX\\javafx-sdk-25\\lib\\jdk.jsobject.jar",
+        "d:\\Coding Apps\\JavaFX\\javafx-sdk-25\\lib\\jfx.incubator.input.jar",
+        "d:\\Coding Apps\\JavaFX\\javafx-sdk-25\\lib\\javafx.base.jar",
+        "d:\\Coding Apps\\JavaFX\\javafx-sdk-25\\lib\\javafx.controls.jar",
+        "d:\\Coding Apps\\JavaFX\\javafx-sdk-25\\lib\\javafx-swt.jar",
+        "d:\\Coding Apps\\JavaFX\\javafx-sdk-25\\lib\\jfx.incubator.richtext.jar",
+        "d:\\Coding Apps\\JavaFX\\javafx-sdk-25\\lib\\javafx.graphics.jar",
+        "d:\\Coding Apps\\JavaFX\\javafx-sdk-25\\lib\\javafx.fxml.jar",
+        "d:\\Coding Apps\\JavaFX\\javafx-sdk-25\\lib\\javafx.media.jar",
+        "d:\\Coding Apps\\JavaFX\\javafx-sdk-25\\lib\\javafx.swing.jar"
+    ],
+    "java.debug.settings.onBuildFailureProceed": true
+}

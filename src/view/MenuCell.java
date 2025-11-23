@@ -5,6 +5,9 @@ import javafx.scene.control.ListCell;
 import javafx.scene.layout.HBox;
 import javafx.scene.text.Text;
 
+import model.MenuItem;
+import controller.MainController;
+
 public class MenuCell extends ListCell<MenuItem> {
 
     private MainController controller;

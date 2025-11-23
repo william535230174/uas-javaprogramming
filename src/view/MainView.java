@@ -8,6 +8,11 @@ import javafx.scene.control.ListView;
 import javafx.scene.layout.BorderPane;
 import javafx.scene.layout.HBox;
 import javafx.stage.Stage;
+import javafx.collections.ListChangeListener;
+
+import controller.MainController;
+import model.MenuItem;
+import model.OrderItem;
 
 public class MainView {
 
@@ -27,7 +32,10 @@ public class MainView {
             System.out.println("Pesanan diproses. Total Rp " + controller.getTotal());
         });
 
-        controller.cart.addListener(c -> total.setText("Total: Rp " + controller.getTotal()));
+        controller.cart.addListener(
+            (ListChangeListener<OrderItem>) change -> 
+                total.setText("Total: Rp " + controller.getTotal())
+        );
 
         HBox bottom = new HBox(25, total, confirm);
         bottom.setPadding(new Insets(15));

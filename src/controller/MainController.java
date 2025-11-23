@@ -2,6 +2,8 @@ package controller;
 
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
+import model.MenuItem;
+import model.OrderItem;
 
 public class MainController {
     public ObservableList<MenuItem> menu = FXCollections.observableArrayList();

@@ -5,6 +5,8 @@ import javafx.scene.control.ListCell;
 import javafx.scene.layout.HBox;
 import javafx.scene.text.Text;
 
+import model.OrderItem;
+
 public class CartCell extends ListCell<OrderItem> {
 
     @Override
